@@ -18,15 +18,6 @@ while alive:
     sleep()  # optional
 ```
 
-</td>
-<td width="55%">
-
-☕ **By day** — Turn coffee into enterprise Java/Spring Boot apps that handle real money for real companies. Also yell at Terraform and Ansible until infrastructure behaves.
-
-🌙 **By night** — Teach 22 AI agents to trade Indian stocks (they still can't beat Jhunjhunwala). Build tools that make complex data actually useful for humans.
-
-</td>
-</tr>
 </table>
 
 ---
@@ -49,12 +40,7 @@ while alive:
 
 ---
 
-### Featured Projects
 
-| Project | Description | Stack |
-|---|---|---|
-| [**ai-hedge-fund-india**](https://github.com/ashutoshsinghpr7/ai-hedge-fund-india) | 22 AI agents analyzing Indian NSE/BSE stocks with LangGraph — from Buffett to Jhunjhunwala | `Python` `LangGraph` `LangChain` `DeepSeek` |
-| [**marble-taxonomy-explorer**](https://github.com/ashutoshsinghpr7/marble-taxonomy-explorer) | 1,590 topics, 3,221 dependencies — searchable, browsable, visualized with Cytoscape.js | `Astro` `Svelte` `TypeScript` `Tailwind` |
 
 ---
 
